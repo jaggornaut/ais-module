@@ -1,0 +1,11 @@
+services:
+  ais-module:
+    image: ghcr.io/jaggornaut/ais-module:latest
+    container_name: ais-module
+    build: .
+    network_mode: host
+    devices:
+      - /dev/bus/usb:/dev/bus/usb
+    volumes:
+      - ./config:/config:ro
+    restart: unless-stopped

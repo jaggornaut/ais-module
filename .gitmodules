@@ -1,0 +1,3 @@
+[submodule "libs/ais-cpp-lib"]
+	path = libs/ais-cpp-lib
+	url = https://github.com/jaggornaut/ais-cpp-lib.git

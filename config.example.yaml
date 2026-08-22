@@ -1,0 +1,14 @@
+sdr_settings:
+  device_index: 0
+  center_frequency: 162000000
+  sample_rate: 1536000
+  tuner_gain: auto
+  rtl_agc: true
+
+vessel_settings:
+  expiry_seconds: 900
+
+mqtt_settings:
+  broker_address: "tcp://127.0.0.1:1883"
+  client_id: "ais_processor_instance"
+  topic_base: "ais/vessel/"

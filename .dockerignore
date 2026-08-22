@@ -1,0 +1,8 @@
+cmake-build-*/
+build/
+.git/
+.idea/
+.vscode/
+config/
+*.md
+LICENSE
